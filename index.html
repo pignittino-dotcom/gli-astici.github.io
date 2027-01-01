@@ -33,20 +33,20 @@
       justify-content: center;
       align-items: center;
       gap: 25px;
-      max-width: 1350px;
-      margin: 40px auto;
+      max-width: 1400px;
+      margin: 35px auto;
       padding: 0 20px;
     }
     .side-col {
       display: flex;
       flex-direction: column;
-      gap: 20px;
-      width: 240px;
+      gap: 18px;
+      width: 230px;
       flex-shrink: 0;
     }
     .side-col img {
       width: 100%;
-      height: 240px;
+      height: 210px;
       object-fit: cover;
       border-radius: 12px;
       border: 3px solid #b82914;
@@ -76,8 +76,8 @@
     }
     @media (max-width: 950px) {
       .layout { flex-direction: column; }
-      .side-col { flex-direction: row; width: 100%; justify-content: center; }
-      .side-col img { width: 45%; height: 180px; }
+      .side-col { flex-direction: row; flex-wrap: wrap; width: 100%; justify-content: center; }
+      .side-col img { width: 30%; height: 150px; }
       .box h1 { font-size: 32px; }
       .box p { font-size: 20px; }
     }
@@ -93,19 +93,23 @@
   </nav>
 
   <div class="layout">
+    <!-- Colonna sinistra: Mark Arm, Kurt Cobain, Ozzy Osbourne -->
     <div class="side-col">
-      <img src="https://wikimedia.org" alt="Kurt Cobain">
-      <img src="https://wikimedia.org" alt="Ozzy Osbourne">
+      <img src="mark.jpg" alt="Mark Arm">
+      <img src="kurt.jpg" alt="Kurt Cobain">
+      <img src="ozzy.jpg" alt="Ozzy Osbourne">
     </div>
 
+    <!-- Riquadro centrale grande -->
     <div class="box">
       <h1>Benvenuti nel sito degli Astici</h1>
       <p>Noi siamo gli astici, un gruppo di ragazzi iglesienti a cui piace spalmare schiuma da barba in giro per la città. Se non ascolti metal, punk o grunge, o non ti piacciono gli anime chiudi il sito.</p>
     </div>
 
+    <!-- Colonna destra: JoJo e Hollow Knight -->
     <div class="side-col">
-      <img src="https://wikimedia.org" alt="JoJo">
-      <img src="https://wikimedia.org" alt="Hollow Knight">
+      <img src="jojo.jpg" alt="JoJo">
+      <img src="hollow.jpg" alt="Hollow Knight">
     </div>
   </div>
 
